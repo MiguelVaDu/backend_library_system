@@ -1,0 +1,480 @@
+[
+    {
+        "props": {
+            "location": ["Casa", "Biblioteca"],
+            "genre": ["Autoayuda", "Motivacional"],
+            "mood": ["Motivador", "Reflexivo"],
+            "year": 2012,
+            "popularity": 8.4
+        },
+        "response": {
+            "title": "Los 7 Hábitos de la Gente Altamente Efectiva",
+            "author": "Stephen R. Covey",
+            "img": "https://www.libreriasur.com.pe/imagenes/9786125/978612502740.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Café", "Parque"],
+            "genre": ["Ficción", "Romance"],
+            "mood": ["Romántico", "Emocionante"],
+            "year": 2018,
+            "popularity": 8.2
+        },
+        "response": {
+            "title": "El Cociente del Beso",
+            "author": "Helen Hoang",
+            "img": "https://cdn.gobookmart.com/wp-content/uploads/2023/09/8-42.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Universidad"],
+            "genre": ["Ciencia Ficción", "Distopía"],
+            "mood": ["Intenso", "Reflexivo"],
+            "year": 1949,
+            "popularity": 9.1
+        },
+        "response": {
+            "title": "1984",
+            "author": "George Orwell",
+            "img": "https://www.libreriasur.com.pe/imagenes/9786124/978612426213.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Casa", "Parque"],
+            "genre": ["Fantasía", "Aventura"],
+            "mood": ["Mágico", "Emocionante"],
+            "year": 1997,
+            "popularity": 9.3
+        },
+        "response": {
+            "title": "Harry Potter y la Piedra Filosofal",
+            "author": "J.K. Rowling",
+            "img": "https://d3fvqmu2193zmz.cloudfront.net/items_2/uid_commerces.1/uid_items_2.2025041416464160049/500x500/67FFE20A937AE-Harry-Potter-Y-La-Piedra-Filosofal.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Oficina"],
+            "genre": ["Negocios", "Liderazgo"],
+            "mood": ["Inspirador", "Práctico"],
+            "year": 2001,
+            "popularity": 8.7
+        },
+        "response": {
+            "title": "Empresas que Sobresalen",
+            "author": "Jim Collins",
+            "img": "https://imagessl6.casadellibro.com/a/l/s5/56/9788496426856.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Café", "Casa"],
+            "genre": ["Misterio", "Thriller"],
+            "mood": ["Suspenso", "Intenso"],
+            "year": 2014,
+            "popularity": 8.5
+        },
+        "response": {
+            "title": "La Chica del Tren",
+            "author": "Paula Hawkins",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_743028-MLM48334424333_112021-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Parque", "Playa"],
+            "genre": ["Aventura", "Ficción"],
+            "mood": ["Emocionante", "Inspirador"],
+            "year": 2012,
+            "popularity": 8.8
+        },
+        "response": {
+            "title": "El Alquimista",
+            "author": "Paulo Coelho",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_643513-MLC42076851474_062020-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Estudio"],
+            "genre": ["Ciencia", "Divulgación"],
+            "mood": ["Fascinante", "Educativo"],
+            "year": 2011,
+            "popularity": 8.6
+        },
+        "response": {
+            "title": "Sapiens: De Animales a Dioses",
+            "author": "Yuval Noah Harari",
+            "img": "https://www.libreriasur.com.pe/imagenes/9788419/978841939971.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Casa", "Café"],
+            "genre": ["Romance", "Drama"],
+            "mood": ["Romántico", "Emocional"],
+            "year": 2019,
+            "popularity": 8.3
+        },
+        "response": {
+            "title": "El Engaño del Amor Español",
+            "author": "Elena Armas",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_941813-CBT75852221019_042024-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Oficina", "Biblioteca"],
+            "genre": ["Productividad", "Autoayuda"],
+            "mood": ["Práctico", "Motivador"],
+            "year": 2018,
+            "popularity": 8.9
+        },
+        "response": {
+            "title": "Hábitos Atómicos",
+            "author": "James Clear",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_800854-MPE69951942678_062023-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Casa", "Biblioteca"],
+            "genre": ["Realismo Mágico", "Ficción"],
+            "mood": ["Mágico", "Profundo"],
+            "year": 1967,
+            "popularity": 9.2
+        },
+        "response": {
+            "title": "Cien Años de Soledad",
+            "author": "Gabriel García Márquez",
+            "img": "hhttps://www.libreriasur.com.pe/imagenes/9789588/978958888621.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Universidad", "Biblioteca"],
+            "genre": ["Filosofía", "Existencialismo"],
+            "mood": ["Profundo", "Reflexivo"],
+            "year": 1942,
+            "popularity": 8.9
+        },
+        "response": {
+            "title": "El Extranjero",
+            "author": "Albert Camus",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_892852-MLU52592752860_112022-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Casa", "Café"],
+            "genre": ["Drama", "Ficción"],
+            "mood": ["Conmovedor", "Emocional"],
+            "year": 2003,
+            "popularity": 8.7
+        },
+        "response": {
+            "title": "Cometas en el Cielo",
+            "author": "Khaled Hosseini",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_709704-MLA82151379772_022025-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Estudio"],
+            "genre": ["Clásico", "Drama"],
+            "mood": ["Romántico", "Melancólico"],
+            "year": 1813,
+            "popularity": 9.0
+        },
+        "response": {
+            "title": "Orgullo y Prejuicio",
+            "author": "Jane Austen",
+            "img": "https://www.libreriasur.com.pe/imagenes/9788420/978842048533.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Tren", "Viaje"],
+            "genre": ["Aventura", "Ficción"],
+            "mood": ["Emocionante", "Inspirador"],
+            "year": 2009,
+            "popularity": 8.4
+        },
+        "response": {
+            "title": "El Símbolo Perdido",
+            "author": "Dan Brown",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_939447-MLU70848501661_082023-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Casa", "Jardín"],
+            "genre": ["Poesía", "Reflexión"],
+            "mood": ["Poético", "Profundo"],
+            "year": 1924,
+            "popularity": 8.8
+        },
+        "response": {
+            "title": "El Profeta",
+            "author": "Kahlil Gibran",
+            "img": "https://www.libreriasur.com.pe/imagenes/9788479/978847953826.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Universidad"],
+            "genre": ["Psicología", "Autoayuda"],
+            "mood": ["Revelador", "Transformador"],
+            "year": 2016,
+            "popularity": 8.6
+        },
+        "response": {
+            "title": "El Sutil Arte de que te Importe un Carajo",
+            "author": "Mark Manson",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_988522-MLA82154761834_022025-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Café", "Casa"],
+            "genre": ["Thriller", "Misterio"],
+            "mood": ["Adictivo", "Suspenso"],
+            "year": 2012,
+            "popularity": 8.9
+        },
+        "response": {
+            "title": "Perdida",
+            "author": "Gillian Flynn",
+            "img": "https://www.penguinlibros.com/pe/3837211-home_default/perdida.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Playa", "Gobierno"],
+            "genre": ["Aventura", "Juvenil"],
+            "mood": ["Divertido", "Emocionante"],
+            "year": 2010,
+            "popularity": 8.7
+        },
+        "response": {
+            "title": "Los Juegos del Hambre",
+            "author": "Suzanne Collins",
+            "img": "https://anterior.mrbooks.com/mrbooks/portadas/9786287514188.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Casa"],
+            "genre": ["Ficción Histórica", "Drama"],
+            "mood": ["Conmovedor", "Épico"],
+            "year": 2005,
+            "popularity": 9.1
+        },
+        "response": {
+            "title": "La Ladrona de Libros",
+            "author": "Markus Zusak",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_903200-MLU70497974883_072023-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Oficina", "Biblioteca"],
+            "genre": ["Finanzas", "Educación"],
+            "mood": ["Ilustrador", "Práctico"],
+            "year": 1997,
+            "popularity": 8.5
+        },
+        "response": {
+            "title": "Padre Rico, Padre Pobre",
+            "author": "Robert Kiyosaki",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_969158-MPE50937748596_072022-O-libro-padre-rico-padre-pobre-original-fisico.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Montaña", "Cabaña"],
+            "genre": ["Aventura", "Supervivencia"],
+            "mood": ["Intenso", "Inspirador"],
+            "year": 2016,
+            "popularity": 8.3
+        },
+        "response": {
+            "title": "Hacia Rutas Salvajes",
+            "author": "Jon Krakauer",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_456605-MPE25047619344_092016-O-dvd-hacia-rutas-salvajes.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Casa", "Sillón"],
+            "genre": ["Ficción", "Drama"],
+            "mood": ["Conmovedor", "Humano"],
+            "year": 2017,
+            "popularity": 8.8
+        },
+        "response": {
+            "title": "Un Hombre Llamado Ove",
+            "author": "Fredrik Backman",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_735303-MPE83975404834_052025-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Estudio"],
+            "genre": ["Ciencia Ficción", "Aventura"],
+            "mood": ["Fascinante", "Emocionante"],
+            "year": 2011,
+            "popularity": 8.9
+        },
+        "response": {
+            "title": "Ready Player One",
+            "author": "Ernest Cline",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_809658-MLM71033195722_082023-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Café", "Parque"],
+            "genre": ["Romance", "Contemporáneo"],
+            "mood": ["Dulce", "Romántico"],
+            "year": 2019,
+            "popularity": 8.4
+        },
+        "response": {
+            "title": "El Juego del Odio",
+            "author": "Sally Thorne",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_955848-MLA75562387276_042024-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Casa", "Biblioteca"],
+            "genre": ["Misterio", "Ficción"],
+            "mood": ["Intrigante", "Suspenso"],
+            "year": 1934,
+            "popularity": 9.0
+        },
+        "response": {
+            "title": "Asesinato en el Orient Express",
+            "author": "Agatha Christie",
+            "img": "https://www.libreriasur.com.pe/imagenes/9786070/978607074398.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Playa", "Vacaciones"],
+            "genre": ["Aventura", "Ficción"],
+            "mood": ["Divertido", "Emocionante"],
+            "year": 1952,
+            "popularity": 8.7
+        },
+        "response": {
+            "title": "El Viejo y el Mar",
+            "author": "Ernest Hemingway",
+            "img": "https://imagessl0.casadellibro.com/a/l/s5/80/9788499089980.webp"
+        }
+    },
+
+    
+    {
+        "props": {
+            "location": ["Avión", "Viaje", "Aventura"],
+            "genre": ["Ficción", "Misterio", "Conspiración"],
+            "mood": ["Emocionante", "Intrigante", "Adictivo"],
+            "year": 2003,
+            "popularity": 8.4
+        },
+        "response": {
+            "title": "El Código Da Vinci",
+            "author": "Dan Brown",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_709076-MLU69501116859_052023-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Hospital", "Casa", "Reflexión"],
+            "genre": ["Ficción", "Drama", "Juvenil"],
+            "mood": ["Conmovedor", "Emocional", "Inspirador"],
+            "year": 2012,
+            "popularity": 9.0
+        }, 
+        "response": {
+            "title": "Bajo la Misma Estrella",
+            "author": "John Green",
+            "img": "https://www.penguinlibros.com/pe/6270312-large_default/bajo-la-misma-estrella.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Universidad", "Investigación"],
+            "genre": ["Ciencia", "Divulgación", "Tecnología"],
+            "mood": ["Fascinante", "Revelador", "Futurista"],
+            "year": 2017,
+            "popularity": 8.7
+        },
+        "response": {
+            "title": "Homo Deus",
+            "author": "Yuval Noah Harari",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_735502-MPE46001275657_052021-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Café", "Tarde", "Relax"],
+            "genre": ["Ficción", "Drama", "Familiar"],
+            "mood": ["Nostálgico", "Conmovedor", "Humano"],
+            "year": 1960,
+            "popularity": 9.2
+        },
+        "response": {
+            "title": "Matar a un Ruiseñor",
+            "author": "Harper Lee",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_978959-MPE77487372263_072024-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Noche", "Suspenso", "Casa"],
+            "genre": ["Terror", "Psicológico", "Sobrenatural"],
+            "mood": ["Aterrador", "Intenso", "Inquietante"],
+            "year": 1977,
+            "popularity": 8.8
+        },
+        "response": {
+            "title": "El Resplandor",
+            "author": "Stephen King",
+            "img": "https://www.libreriasur.com.pe/imagenes/9788466/978846635731.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Parque", "Naturaleza", "Meditación"],
+            "genre": ["Filosofía", "Espiritual", "Autoayuda"],
+            "mood": ["Inspirador", "Profundo", "Transformador"],
+            "year": 2006,
+            "popularity": 8.5
+        },
+        "response": {
+            "title": "El Poder del Ahora",
+            "author": "Eckhart Tolle",
+            "img": "https://http2.mlstatic.com/D_NQ_NP_737140-MLU77515101089_072024-O.webp"
+        }
+    },
+    {
+        "props": {
+            "location": ["Biblioteca", "Estudio", "Investigación"],
+            "genre": ["Ciencia Ficción", "Filosófico", "Clásico"],
+            "mood": ["Profundo", "Fascinante", "Desafiante"],
+            "year": 1965,
+            "popularity": 8.9
+        },
+        "response": {
+            "title": "Dune",
+            "author": "Frank Herbert",
+            "img": "https://www.libreriasur.com.pe/imagenes/9788466/978846635377.webp"
+        }
+    }
+]
