@@ -89,7 +89,7 @@ Escala (entera) de 1 a 10. Si se envía un valor `p`, se considera el rango `[p,
 1. Clonar el repositorio:
       ```bash
       git clone <URL_DEL_REPO>
-      cd sist.esp_libros
+      cd backend_library_system
       ```
 2. Crear entorno virtual:
       ```bash
