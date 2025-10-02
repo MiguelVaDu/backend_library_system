@@ -107,5 +107,6 @@ Escala (entera) de 1 a 10. Si se envía un valor `p`, se considera el rango `[p,
 
 4. Ejecutar (desarrollo):
       ```bash
+      py app.py
       flask --app app run --debug
       ```
